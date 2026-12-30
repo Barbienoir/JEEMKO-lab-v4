@@ -1,0 +1,8 @@
+{
+  "name": "Remix Jeemko Lab",
+  "description": "Plateforme web de commande et de personnalisation d\u0027objets par impression 3D à Dakar, Sénégal — Espace Client et Espace Atelier synchronisés.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
